@@ -1,0 +1,18 @@
+2025-07-28 21:33:54,173 - __main__ - ERROR - API Error: 405 Client Error: Method Not Allowed for url: http://localhost/laravel/laravel-10-school/public/attendance
+2025-07-28 21:33:56,714 - __main__ - ERROR - API Error: 405 Client Error: Method Not Allowed for url: http://localhost/laravel/laravel-10-school/public/attendance
+2025-07-28 21:34:48,844 - __main__ - ERROR - API Error: 419 Client Error: unknown status for url: http://localhost/laravel/laravel-10-school/public/attendance
+2025-07-28 21:34:51,148 - __main__ - ERROR - API Error: 419 Client Error: unknown status for url: http://localhost/laravel/laravel-10-school/public/attendance
+2025-07-28 21:44:52,375 - __main__ - INFO - API Response: 200 - "success"
+2025-07-28 21:44:59,404 - __main__ - INFO - API Response: 200 - "success"
+2025-07-28 21:45:06,870 - __main__ - INFO - API Response: 200 - "success"
+2025-07-28 21:45:08,911 - __main__ - INFO - API Response: 200 - "success"
+2025-07-28 21:45:12,218 - __main__ - INFO - API Response: 200 - "success"
+2025-07-28 21:46:43,249 - __main__ - INFO - API Response: 200 - "success"
+2025-07-29 06:26:21,366 - __main__ - INFO - [<Finger> [uid:  1, fid:6, size:1388 v:1 t:b'4c2f535332310000...0e2f0000000b4552']]
+2025-07-29 06:59:22,785 - __main__ - INFO - [<Finger> [uid:  1, fid:6, size:1388 v:1 t:b'4c2f535332310000...0e2f0000000b4552'], <Finger> [uid:  4, fid:6, size: 688 v:1 t:b'4bf3535332310000...09f30000000b4552']]
+2025-07-29 07:07:27,300 - __main__ - INFO - [<User>: [uid:1, name:Md. Masud Parvaze user_id:538060], <User>: [uid:2, name:Shahadat user_id:1], <User>: [uid:3, name:Saima user_id:2], <User>: [uid:4, name:Shahadat user_id:3]]
+2025-07-29 21:41:37,543 - __main__ - ERROR - API Error: 500 Server Error: Internal Server Error for url: http://localhost/laravel/laravel-10-school/public/attendance
+2025-07-29 21:41:39,569 - __main__ - ERROR - API Error: 500 Server Error: Internal Server Error for url: http://localhost/laravel/laravel-10-school/public/attendance
+2025-07-29 21:43:20,638 - __main__ - ERROR - API Error: 500 Server Error: Internal Server Error for url: http://localhost/laravel/laravel-10-school/public/attendance
+2025-07-29 21:43:22,661 - __main__ - ERROR - API Error: 500 Server Error: Internal Server Error for url: http://localhost/laravel/laravel-10-school/public/attendance
+2025-07-29 22:32:08,282 - __main__ - ERROR - API Error: HTTPConnectionPool(host='localhost', port=80): Read timed out. (read timeout=5)
